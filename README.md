@@ -13,8 +13,8 @@ PHP developer from the Black Country. Ten years in, mostly Laravel.
 ### Latest writing
 
 <table>
-<!-- BLOG-POST-LIST:START --><tr><td><a href="https://jackbayliss.com/blog/planetscale-on-laravel-cloud/"><b>PlanetScale on Laravel Cloud: Moving a 15-Year-Old App</b></a><br>Running PlanetScale on Laravel Cloud: how we moved a 15-year-old app, the 100k row limit, DB::olap&lpar;&rpar;, 20s transactions and running Vitess locally.</td><td align="right" nowrap><sub>Dec 13, 2026</sub></td></tr>
-<tr><td><a href="https://jackbayliss.com/blog/feature-flags-in-laravel/"><b>Feature Flags in Laravel, and Why They&#39;re So Good</b></a><br>What feature flags are, how to add them to a Laravel app with a simple config file or Pennant, and why they make releasing code safer and less stressful.</td><td align="right" nowrap><sub>Nov 29, 2026</sub></td></tr>
+<!-- BLOG-POST-LIST:START --><tr><td><a href="https://jackbayliss.com/blog/planetscale-on-laravel-cloud/"><b>PlanetScale on Laravel Cloud: Moving a 15-Year-Old App</b></a><br>Running PlanetScale on Laravel Cloud: how we moved a 15-year-old app, the 100k row limit, DB::olap&lpar;&rpar;, 20s transactions and running Vitess locally.</td></tr>
+<tr><td><a href="https://jackbayliss.com/blog/feature-flags-in-laravel/"><b>Feature Flags in Laravel, and Why They&#39;re So Good</b></a><br>What feature flags are, how to add them to a Laravel app with a simple config file or Pennant, and why they make releasing code safer and less stressful.</td></tr>
 <!-- BLOG-POST-LIST:END -->
 </table>
 

@@ -18,6 +18,5 @@ jobs:
         with:
           feed_list: https://jackbayliss.com/blog/index.xml
           max_post_count: 2
-          date_format: mmm d, yyyy
-          template: '<tr><td><a href="$url"><b>$title</b></a><br>$description</td><td align="right" nowrap><sub>$date</sub></td></tr>$newline'
+          template: '<tr><td><a href="$url"><b>$title</b></a><br>$description</td></tr>$newline'
           commit_message: Update latest writing
