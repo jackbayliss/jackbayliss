@@ -7,7 +7,7 @@ PHP developer from the Black Country. Ten years in, mostly Laravel.
 <table>
   <tr>
     <td width="140"><b>Now</b></td>
-    <td>Software Developer at <b>Fusions PIM</b>, on a 13 year old Laravel platform used by a big UK supermarket. Led our move to Laravel Cloud.</td>
+    <td>Software Developer at <b>Fusions PIM</b></td>
   </tr>
   <tr>
     <td><b>Open source</b></td>
