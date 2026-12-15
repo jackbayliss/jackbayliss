@@ -1,0 +1,23 @@
+name: Latest writing
+
+on:
+  schedule:
+    - cron: '0 7 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: https://jackbayliss.com/blog/index.xml
+          max_post_count: 2
+          date_format: mmm d, yyyy
+          template: '<tr><td><a href="$url"><b>$title</b></a><br>$description</td><td align="right" nowrap><sub>$date</sub></td></tr>$newline'
+          commit_message: Update latest writing

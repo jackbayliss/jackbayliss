@@ -1,13 +1,24 @@
 # Hi, I'm Jack 🤙🏻👨🏻‍🦰💻
 
-[![Laravel Contributor](https://badge.laravel.cloud/contributor/jackbayliss)](https://badge.laravel.cloud/contributor/jackbayliss/contributions)
-![Profile Views](https://komarev.com/ghpvc/?username=jackbayliss)
+PHP developer from the Black Country. Ten years in, mostly Laravel.
 
-I'm a full time software developer who is passionate about open-source. I mainly work in PHP, and Laravel, but have used various other languages and frameworks such as... Python, React and Angular... NextJS, React Native, Ionic and Hugo.
- 
- ![trophy](https://stable-github-profile-trophy.vercel.app/?username=jackbayliss)
- 
-## Find me around the web 🌎:<a href="https://github.com/sponsors/jackbayliss"><img align="left" width="300" height="300" padding="25" src="https://github.com/jackbayliss/jackbayliss/blob/master/octocat.png?raw=true"></a>
--    <a href="https://jackbayliss.com">jackbayliss.com</a>
--    [X](https://x.com/jackbayliss1996)
--    [Email me](mailto:github@jackbayliss.com?subject=Hello!)
+[![Laravel Contributor](https://badge.laravel.cloud/contributor/jackbayliss)](https://badge.laravel.cloud/contributor/jackbayliss/contributions)
+
+**Now** · Software Developer at Fusions PIM, on a 13 year old Laravel platform used by a big UK supermarket. Led our move to Laravel Cloud.
+
+**Open source** · Regular contributor to the Laravel framework, and to a lot of packages around it. [Merged PRs →](https://github.com/search?q=is%3Apr+author%3Ajackbayliss+is%3Amerged&type=pullrequests)
+
+**Stack** · PHP, Laravel, Livewire, Pest, MySQL. Also Vue, React, React Native, Python and AWS.
+
+### Latest writing
+
+<table>
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
+</table>
+
+[More on the blog →](https://jackbayliss.com/blog/)
+
+---
+
+[jackbayliss.com](https://jackbayliss.com) · [X](https://x.com/jackbayliss1996) · [Email](mailto:github@jackbayliss.com?subject=Hello!) · [RSS](https://jackbayliss.com/blog/index.xml) · [Sponsor](https://github.com/sponsors/jackbayliss)
