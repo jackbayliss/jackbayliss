@@ -1,8 +1,8 @@
 # Hi, I'm Jack 🤙🏻👨🏻‍🦰💻
 
-PHP developer from the Black Country. Ten years in, mostly Laravel.
-
 [![Laravel Contributor](https://badge.laravel.cloud/contributor/jackbayliss)](https://badge.laravel.cloud/contributor/jackbayliss/contributions)
+
+PHP developer from the Black Country. Ten years in, mostly Laravel.
 
 **Now** · Software Developer at Fusions PIM, on a 13 year old Laravel platform used by a big UK supermarket. Led our move to Laravel Cloud.
 
