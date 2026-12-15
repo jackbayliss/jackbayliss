@@ -4,20 +4,11 @@ PHP developer from the Black Country. Ten years in, mostly Laravel.
 
 [![Laravel Contributor](https://badge.laravel.cloud/contributor/jackbayliss)](https://badge.laravel.cloud/contributor/jackbayliss/contributions)
 
-<table>
-  <tr>
-    <td width="140"><b>Now</b></td>
-    <td>Software Developer at <b>Fusions PIM</b>, on a 13 year old Laravel platform used by a big UK supermarket. Led our move to Laravel Cloud.</td>
-  </tr>
-  <tr>
-    <td><b>Open source</b></td>
-    <td>Regular contributor to the Laravel framework, and to a lot of packages around it. <a href="https://github.com/search?q=is%3Apr+author%3Ajackbayliss+is%3Amerged&type=pullrequests">Merged PRs →</a></td>
-  </tr>
-  <tr>
-    <td><b>Stack</b></td>
-    <td>PHP, Laravel, Livewire, Pest, MySQL. Also Vue, React, React Native, Python and AWS.</td>
-  </tr>
-</table>
+**Now** · Software Developer at Fusions PIM, on a 13 year old Laravel platform used by a big UK supermarket. Led our move to Laravel Cloud.
+
+**Open source** · Regular contributor to the Laravel framework, and to a lot of packages around it. See my [merged PRs](https://github.com/search?q=is%3Apr+author%3Ajackbayliss+is%3Amerged&type=pullrequests).
+
+**Stack** · PHP, Laravel, Livewire, Pest, MySQL. Also Vue, React, React Native, Python and AWS.
 
 ### Latest writing
 
@@ -27,7 +18,7 @@ PHP developer from the Black Country. Ten years in, mostly Laravel.
 <!-- BLOG-POST-LIST:END -->
 </table>
 
-[More on the blog →](https://jackbayliss.com/blog/)
+[More on the blog](https://jackbayliss.com/blog/)
 
 ---
 
