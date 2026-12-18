@@ -1,5 +1,6 @@
 # Hi, I'm Jack 🤙🏻👨🏻‍🦰💻
 
+![Profile Views](https://komarev.com/ghpvc/?username=jackbayliss)
 [![Laravel Contributor](https://badge.laravel.cloud/contributor/jackbayliss)](https://badge.laravel.cloud/contributor/jackbayliss/contributions)
 
 PHP developer from the Black Country. Ten years in, mostly Laravel.
